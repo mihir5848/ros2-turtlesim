@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <circle cx="100" cy="100" r="80"
+    fill="none" stroke="white" stroke-width="4"/>
+  <text x="100" y="195" text-anchor="middle"
+    fill="white" font-size="14" font-family="Arial">Circle</text>
+</svg>

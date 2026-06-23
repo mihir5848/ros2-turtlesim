@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <polygon points="100,10 190,180 10,180"
+    fill="none" stroke="white" stroke-width="4"/>
+  <text x="100" y="198" text-anchor="middle"
+    fill="white" font-size="14" font-family="Arial">Triangle</text>
+</svg>

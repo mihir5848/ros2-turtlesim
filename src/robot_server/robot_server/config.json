@@ -1,0 +1,43 @@
+{
+    "_comment": "Industrial turtlesim robot config. All values validated against min/max before applying.",
+
+    "linear_speed": {
+        "value": 2.0,
+        "min": 0.5,
+        "max": 4.0,
+        "unit": "m/s",
+        "description": "Forward speed of turtle. Below 0.5 barely moves. Above 4.0 goes off screen."
+    },
+
+    "angular_speed": {
+        "value": 1.5,
+        "min": 0.5,
+        "max": 3.0,
+        "unit": "rad/s",
+        "description": "Turning speed. Below 0.5 turns too slow. Above 3.0 overshoots angle."
+    },
+
+    "side_duration": {
+        "value": 1.8,
+        "min": 0.5,
+        "max": 3.0,
+        "unit": "seconds",
+        "description": "How long turtle moves per side. Controls shape size."
+    },
+
+    "circle_speed": {
+        "value": 1.5,
+        "min": 0.5,
+        "max": 3.0,
+        "unit": "m/s",
+        "description": "Forward speed for circle. Controls circle size."
+    },
+
+    "circle_angular": {
+        "value": 1.0,
+        "min": 0.3,
+        "max": 2.0,
+        "unit": "rad/s",
+        "description": "Angular speed for circle. Controls how tight the circle is."
+    }
+}
